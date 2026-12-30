@@ -56,7 +56,7 @@
     }
   ],
   "contact": {
-    "appsScriptEndpoint": "PASTE_DEPLOYED_APPS_SCRIPT_WEB_APP_URL_HERE",
+    "appsScriptEndpoint": "https://script.google.com/macros/s/AKfycbw-YqwcvHK1MmaJmaZDc2Ho654gf5gnSSqRBlzkptWSB0Ocni_w-ic3xmymB0hTZr3DPA/exec",
     "notificationEmail": "vedagyanseturesearchsolutions@gmail.com",
     "acknowledgementEnabled": true
   },
