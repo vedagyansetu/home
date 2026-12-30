@@ -1,0 +1,67 @@
+{
+  "siteUrl": "https://YOUR-DOMAIN.example",
+  "defaultLocale": "en-IN",
+  "market": {
+    "primary": "India",
+    "secondary": "International"
+  },
+  "sections": {
+    "hero": true,
+    "about": true,
+    "services": true,
+    "whyChooseUs": true,
+    "projects": true,
+    "team": true,
+    "stats": false,
+    "testimonials": false,
+    "process": true,
+    "faq": true,
+    "contact": true
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "#home",
+      "section": "hero"
+    },
+    {
+      "label": "About",
+      "href": "#about",
+      "section": "about"
+    },
+    {
+      "label": "Services",
+      "href": "#services",
+      "section": "services"
+    },
+    {
+      "label": "Projects",
+      "href": "#projects",
+      "section": "projects"
+    },
+    {
+      "label": "Team",
+      "href": "#team",
+      "section": "team"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq",
+      "section": "faq"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact",
+      "section": "contact"
+    }
+  ],
+  "contact": {
+    "appsScriptEndpoint": "PASTE_DEPLOYED_APPS_SCRIPT_WEB_APP_URL_HERE",
+    "notificationEmail": "vedagyanseturesearchsolutions@gmail.com",
+    "acknowledgementEnabled": true
+  },
+  "seo": {
+    "robotsIndex": true,
+    "defaultOgImage": "/images/general/og-cover.svg"
+  }
+}
