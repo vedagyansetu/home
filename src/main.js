@@ -485,7 +485,7 @@ function setupForm() {
         if (!settled) {
           showSuccess('');
         }
-      }, 12000);
+      }, 5000);
 
       timeout = setTimeout(() => {
         showError(
