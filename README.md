@@ -51,7 +51,7 @@ vedagyansetu-website/
 2. Commit and push to the production branch (`main`).
 3. Vercel should redeploy automatically.
 4. Use Framework Preset `Other`, Root Directory `./`, leave Build Command empty and set Output Directory to `.`.
-5. Confirm the homepage and a sample image, e.g. `/images/logo/mark.svg`, load successfully.
+5. Confirm the homepage and a sample image, e.g. `/images/logo/logo.webp`, load successfully.
 
 No npm install or build command is required.
 
