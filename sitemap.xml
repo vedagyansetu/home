@@ -1,2 +1,17 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://vedagyansetu.vercel.app/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url><url><loc>https://vedagyansetu.vercel.app/services/research-paper-enhancement/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/services/ai-and-machine-learning-development/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/services/python-and-software-development/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/services/research-coding-and-technical-implementation/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/services/data-analysis-and-statistics/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/services/similarity-and-originality-review/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/projects/vision-inspection/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/projects/literature-clustering/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/projects/research-workflow/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/projects/benchmark-reproduction/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/projects/analytics-suite/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://vedagyansetu.vercel.app/privacy-policy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://vedagyansetu.vercel.app/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://vedagyansetu.vercel.app/privacy-policy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

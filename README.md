@@ -38,7 +38,7 @@ vedagyansetu-website/
 ├── index.html
 ├── privacy-policy.html
 ├── 404.html
-├── favicon.svg
+├── favicon.webp
 ├── robots.txt
 ├── sitemap.xml
 ├── site.webmanifest
@@ -84,7 +84,7 @@ The contact form is not live until the Apps Script Web App endpoint is configure
 6. Copy the deployed `/exec` URL into `data/settings.json` under `contact.appsScriptEndpoint`.
 7. Commit and push the updated JSON.
 8. Submit a real test enquiry and verify the sheet row, business notification and customer acknowledgement.
-
+https://script.google.com/macros/s/AKfycbw-YqwcvHK1MmaJmaZDc2Ho654gf5gnSSqRBlzkptWSB0Ocni_w-ic3xmymB0hTZr3DPA/exec
 Until this endpoint is configured, the form will display a message directing visitors to email. Do not advertise the form as operational before the end-to-end test succeeds.
 
 ## Before public launch
